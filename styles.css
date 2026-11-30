@@ -1665,9 +1665,21 @@ h3 {
     margin-top: -430px;
     padding: 55px 60px;
 
-    background: var(--navy);
+    background: rgba(0, 40, 85, 0.85);
+    transition: background 0.4s ease;
     border-radius: 4px;
     box-shadow: 0 18px 45px rgba(0, 20, 45, 0.15);
+}
+
+.atc-advantage__content:hover,
+.atc-advantage__content:focus-within {
+    background: var(--navy);
+}
+
+@media (hover: none) {
+    .atc-advantage__content {
+        background: var(--navy);
+    }
 }
 
 /* Label */
