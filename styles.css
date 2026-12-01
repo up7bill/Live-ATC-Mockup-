@@ -1627,7 +1627,7 @@ h3 {
 
 .atc-advantage {
     position: relative;
-    padding: 0 0 90px;
+    padding: 0 0 40px;
     background: var(--white);
 }
 
@@ -1970,7 +1970,7 @@ h3 {
 ======================================== */
 
 .atc-news {
-    padding: 100px 0 115px;
+    padding: 40px 0 115px;
     background: var(--white);
 }
 
