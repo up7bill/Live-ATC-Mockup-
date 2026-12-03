@@ -520,16 +520,20 @@
     <main id="main-content">
 
 
-        <!-- ========================================
-             HERO SLIDER
-        ========================================= -->
+       
+<!-- ========================================
+     HERO SLIDER
+======================================== -->
 
-        <section
-            class="hero-slider"
-            aria-label="Featured information"
-        >
+<section
+    class="hero-slider"
+    aria-label="Featured information"
+>
+
     <!-- Campus Announcement Ticker -->
+
     <div class="announcement-bar" role="region" aria-label="Campus announcements">
+
         <div class="announcement-bar__label">
             <span class="announcement-bar__dot"></span>
             <span>ATC UPDATES</span>
@@ -544,232 +548,275 @@
                 <span>Your future starts here. Apply today!</span>
             </div>
         </div>
+
     </div>
 
-            <!-- SLIDES -->
 
-            <div class="hero-slider__slides">
+    <!-- SLIDES -->
+
+    <div class="hero-slider__slides">
 
 
-                <!-- Slide 1 -->
+        <!-- SHARED VIDEO BACKGROUND -->
 
-                <article class="hero-slide is-active">
+        <div class="hero-slider__background" aria-hidden="true">
 
-                    <img
-                        class="hero-slide__image"
-                        src="assets/images/atc-hero-1.jpg"
-                        alt=""
+            <video
+                class="hero-slider__video"
+                id="hero-background-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="assets/images/atc-hero-1.jpg"
+            >
+
+                <source
+                    src="assets/videos/drone footage web banner1.mp4"
+                    type="video/mp4"
+                >
+
+            </video>
+
+            <div class="hero-slider__overlay"></div>
+
+        </div>
+
+
+        <!-- Slide 1 -->
+
+        <article class="hero-slide is-active">
+
+            <div class="container hero-slide__content">
+
+                <p class="hero-slide__eyebrow">
+                    Career-focused education in the heart of Atlanta
+                </p>
+
+                <h1>
+                    Build the skills to move your future forward
+                </h1>
+
+                <p class="hero-slide__description">
+                    Every great future begins with a first step.
+                    Explore educational opportunities designed
+                    to help you discover your path and achieve
+                    your goals at Atlanta Technical College.
+                </p>
+
+                <div class="hero-slide__actions">
+
+                    <a
+                        class="button button--primary button--large"
+                        href="#programs"
                     >
+                        Explore Programs
+                    </a>
 
-                    <div class="hero-slide__overlay"></div>
-
-                    <div class="container hero-slide__content">
-
-                        <p class="hero-slide__eyebrow">
-                            Career-focused education in the heart of Atlanta
-                        </p>
-
-                        <h1>
-                            Build the skills to move your future forward
-                        </h1>
-
-                        <p class="hero-slide__description">
-                            Every great future begins with a first step.
-                Explore educational opportunities designed
-                to help you discover your path and achieve
-                your goals at Atlanta Technical College.
-                        </p>
-
-                        <div class="hero-slide__actions">
-
-                            <a
-                                class="button button--primary button--large"
-                                href="#programs"
-                            >
-                                Explore Programs
-                            </a>
-
-                            <a
-                                class="button button--hero-outline button--large"
-                                href="#"
-                            >
-                                Apply Now
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <!-- Slide 2 -->
-
-                <article class="hero-slide">
-
-                    <img
-                        class="hero-slide__image"
-                        src="assets/images/atc-hero-2.jpg"
-                        alt=""
+                    <a
+                        class="button button--hero-outline button--large"
+                        href="#"
                     >
-
-                    <div class="hero-slide__overlay"></div>
-
-                    <div class="container hero-slide__content">
-
-                        <p class="hero-slide__eyebrow">
-                            Hands-on programs for growing industries
-                        </p>
-
-                        <h2>
-                            Train for the career Atlanta needs next
-                        </h2>
-
-                        <p class="hero-slide__description">
-                            Explore programs in healthcare, technology,
-                            transportation, business, public safety,
-                            media, and skilled trades.
-                        </p>
-
-                        <div class="hero-slide__actions">
-
-                          <a
-                         class="button button--primary button--large"
-                         href="https://atlantatech.lightcastcc.com/assessment?region=Atlanta&amp;radius=50%20miles"
-                            >
-                        Take Career Assessment
-                            </a>
-
-                            <a
-                                class="button button--hero-outline button--large"
-                                href="#"
-                            >
-                                Request Information
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <!-- Slide 3 -->
-
-                <article class="hero-slide">
-
-                    <img
-                        class="hero-slide__image"
-                        src="assets/images/atc-hero-3.jpg"
-                        alt=""
-                    >
-
-                    <div class="hero-slide__overlay"></div>
-
-                    <div class="container hero-slide__content">
-
-                        <p class="hero-slide__eyebrow">
-                            Affordable education and student support
-                        </p>
-
-                        <h2>
-                            Success at your fingertips
-                        </h2>
-
-                        <p class="hero-slide__description">
-                           Prepare for a high-demand career through
-                            affordable, hands-on education designed to
-                            connect you with real opportunities.
-                        </p>
-
-                        <div class="hero-slide__actions">
-
-                            <a
-                                class="button button--primary button--large"
-                                href="#"
-                            >
-                                Pay for College
-                            </a>
-
-                            <a
-                                class="button button--hero-outline button--large"
-                                href="#"
-                            >
-                                Visit Campus
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-
-            <!-- SLIDER CONTROLS -->
-
-            <div class="hero-slider__controls">
-
-                <div class="container hero-slider__controls-inner">
-
-                    <button
-                        class="slider-arrow slider-arrow--previous"
-                        type="button"
-                        aria-label="Previous slide"
-                    >
-                        ←
-                    </button>
-
-
-                    <div
-                        class="slider-pagination"
-                        aria-label="Choose slide"
-                    >
-
-                        <button
-                            class="slider-dot is-active"
-                            type="button"
-                            data-slide="0"
-                            aria-label="Go to slide 1"
-                        >
-                            <span>01</span>
-                        </button>
-
-                        <button
-                            class="slider-dot"
-                            type="button"
-                            data-slide="1"
-                            aria-label="Go to slide 2"
-                        >
-                            <span>02</span>
-                        </button>
-
-                        <button
-                            class="slider-dot"
-                            type="button"
-                            data-slide="2"
-                            aria-label="Go to slide 3"
-                        >
-                            <span>03</span>
-                        </button>
-
-                    </div>
-
-
-                    <button
-                        class="slider-arrow slider-arrow--next"
-                        type="button"
-                        aria-label="Next slide"
-                    >
-                        →
-                    </button>
+                        Apply Now
+                    </a>
 
                 </div>
 
             </div>
 
-        </section>
+        </article>
+
+
+        <!-- Slide 2 -->
+
+        <article class="hero-slide">
+
+            <div class="container hero-slide__content">
+
+                <p class="hero-slide__eyebrow">
+                    Hands-on programs for growing industries
+                </p>
+
+                <h2>
+                    Train for the career Atlanta needs next
+                </h2>
+
+                <p class="hero-slide__description">
+                    Explore programs in healthcare, technology,
+                    transportation, business, public safety,
+                    media, and skilled trades.
+                </p>
+
+                <div class="hero-slide__actions">
+
+                    <a
+                        class="button button--primary button--large"
+                        href="https://atlantatech.lightcastcc.com/assessment?region=Atlanta&amp;radius=50%20miles"
+                    >
+                        Take Career Assessment
+                    </a>
+
+                    <a
+                        class="button button--hero-outline button--large"
+                        href="#"
+                    >
+                        Request Information
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Slide 3 -->
+
+        <article class="hero-slide">
+
+            <div class="container hero-slide__content">
+
+                <p class="hero-slide__eyebrow">
+                    Affordable education and student support
+                </p>
+
+                <h2>
+                    Success at your fingertips
+                </h2>
+
+                <p class="hero-slide__description">
+                    Prepare for a high-demand career through
+                    affordable, hands-on education designed to
+                    connect you with real opportunities.
+                </p>
+
+                <div class="hero-slide__actions">
+
+                    <a
+                        class="button button--primary button--large"
+                        href="#"
+                    >
+                        Pay for College
+                    </a>
+
+                    <a
+                        class="button button--hero-outline button--large"
+                        href="#"
+                    >
+                        Visit Campus
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- SLIDER CONTROLS -->
+
+    <div class="hero-slider__controls">
+
+        <div class="container hero-slider__controls-inner">
+
+            <button
+                class="slider-arrow slider-arrow--previous"
+                type="button"
+                aria-label="Previous slide"
+            >
+                ←
+            </button>
+
+
+            <div
+                class="slider-pagination"
+                aria-label="Choose slide"
+            >
+
+                <button
+                    class="slider-dot is-active"
+                    type="button"
+                    data-slide="0"
+                    aria-label="Go to slide 1"
+                >
+                    <span>01</span>
+                </button>
+
+                <button
+                    class="slider-dot"
+                    type="button"
+                    data-slide="1"
+                    aria-label="Go to slide 2"
+                >
+                    <span>02</span>
+                </button>
+
+                <button
+                    class="slider-dot"
+                    type="button"
+                    data-slide="2"
+                    aria-label="Go to slide 3"
+                >
+                    <span>03</span>
+                </button>
+
+            </div>
+
+
+            <button
+                class="slider-arrow slider-arrow--next"
+                type="button"
+                aria-label="Next slide"
+            >
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- VIDEO PLAY / PAUSE CONTROL -->
+
+    <button
+        class="hero-video-toggle"
+        id="hero-video-toggle"
+        type="button"
+        aria-label="Pause background video"
+        aria-controls="hero-background-video"
+        hidden
+    >
+
+        <svg
+            class="hero-video-toggle__pause"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+        >
+            <rect x="6" y="4" width="4" height="16" rx="1"/>
+            <rect x="14" y="4" width="4" height="16" rx="1"/>
+        </svg>
+
+        <svg
+            class="hero-video-toggle__play"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+            hidden
+        >
+            <path d="M8 5v14l11-7z"/>
+        </svg>
+
+    </button>
+
+</section>
 
 
 <!-- ========================================

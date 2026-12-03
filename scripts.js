@@ -301,6 +301,7 @@ desktopNavigation.addEventListener("change", () => {
 });
 
 
+
 /* ========================================
    HERO SLIDER
 ======================================== */
@@ -317,8 +318,24 @@ const previousButton =
 const nextButton =
     document.querySelector(".slider-arrow--next");
 
+const heroVideo =
+    document.querySelector("#hero-background-video");
+
+const heroVideoToggle =
+    document.querySelector("#hero-video-toggle");
+
+const pauseIcon =
+    document.querySelector(".hero-video-toggle__pause");
+
+const playIcon =
+    document.querySelector(".hero-video-toggle__play");
+
+const reducedMotion =
+    window.matchMedia("(prefers-reduced-motion: reduce)");
+
 let currentSlide = 0;
 let sliderTimer;
+let heroPaused = reducedMotion.matches;
 
 
 /* ========================================
@@ -339,19 +356,34 @@ function displaySlide(index) {
         index = slides.length - 1;
     }
 
-    slides.forEach((slide) => {
-        slide.classList.remove("is-active");
+    slides.forEach((slide, slideIndex) => {
+
+        const isActive = slideIndex === index;
+
+        slide.classList.toggle("is-active", isActive);
+
+        slide.setAttribute(
+            "aria-hidden",
+            String(!isActive)
+        );
+
+        slide.inert = !isActive;
+
     });
 
-    dots.forEach((dot) => {
-        dot.classList.remove("is-active");
+    dots.forEach((dot, dotIndex) => {
+
+        const isActive = dotIndex === index;
+
+        dot.classList.toggle("is-active", isActive);
+
+        if (isActive) {
+            dot.setAttribute("aria-current", "true");
+        } else {
+            dot.removeAttribute("aria-current");
+        }
+
     });
-
-    slides[index].classList.add("is-active");
-
-    if (dots[index]) {
-        dots[index].classList.add("is-active");
-    }
 
     currentSlide = index;
 
@@ -381,21 +413,33 @@ function previousSlide() {
 
 
 /* ========================================
-   AUTOPLAY
+   SLIDER AUTOPLAY
 ======================================== */
 
 function startSlider() {
 
     stopSlider();
 
-    if (slides.length <= 1) {
+    if (slides.length <= 1 || heroPaused) {
         return;
     }
 
-    sliderTimer = setInterval(
-        nextSlide,
-        7000
-    );
+    sliderTimer = setInterval(() => {
+
+        // Avoid changing slides while a visitor
+        // is interacting with the active slide.
+
+        if (
+            slides[currentSlide]?.contains(
+                document.activeElement
+            )
+        ) {
+            return;
+        }
+
+        nextSlide();
+
+    }, 7000);
 
 }
 
@@ -446,7 +490,11 @@ dots.forEach((dot) => {
         const slideNumber =
             Number(dot.dataset.slide);
 
-        if (!Number.isNaN(slideNumber)) {
+        if (
+            Number.isInteger(slideNumber) &&
+            slideNumber >= 0 &&
+            slideNumber < slides.length
+        ) {
 
             displaySlide(slideNumber);
             startSlider();
@@ -459,13 +507,139 @@ dots.forEach((dot) => {
 
 
 /* ========================================
-   INITIALIZE SLIDER
+   HERO PLAY / PAUSE BUTTON
+======================================== */
+
+function updateVideoButton() {
+
+    if (!heroVideoToggle) {
+        return;
+    }
+
+    heroVideoToggle.setAttribute(
+        "aria-label",
+        heroPaused
+            ? "Play hero animation"
+            : "Pause hero animation"
+    );
+
+    if (pauseIcon) {
+        pauseIcon.hidden = heroPaused;
+    }
+
+    if (playIcon) {
+        playIcon.hidden = !heroPaused;
+    }
+
+}
+
+
+function pauseHero() {
+
+    heroPaused = true;
+
+    stopSlider();
+
+    if (heroVideo) {
+        heroVideo.pause();
+    }
+
+    updateVideoButton();
+
+}
+
+
+async function playHero() {
+
+    heroPaused = false;
+
+    if (heroVideo) {
+
+        try {
+
+            heroVideo.muted = true;
+
+            await heroVideo.play();
+
+        } catch (error) {
+
+            // Autoplay may be restricted by
+            // the visitor's browser or device.
+
+            pauseHero();
+
+            return;
+
+        }
+
+    }
+
+    if (!heroPaused) {
+        startSlider();
+    }
+
+    updateVideoButton();
+
+}
+
+
+/* ========================================
+   VIDEO BUTTON EVENT
+======================================== */
+
+if (heroVideoToggle) {
+
+    heroVideoToggle.hidden = false;
+
+    heroVideoToggle.addEventListener("click", () => {
+
+        if (heroPaused) {
+
+            playHero();
+
+        } else {
+
+            pauseHero();
+
+        }
+
+    });
+
+}
+
+
+/* ========================================
+   REDUCED MOTION PREFERENCE
+======================================== */
+
+reducedMotion.addEventListener("change", (event) => {
+
+    if (event.matches) {
+
+        pauseHero();
+
+    }
+
+});
+
+
+/* ========================================
+   INITIALIZE HERO
 ======================================== */
 
 if (slides.length > 0) {
 
     displaySlide(0);
-    startSlider();
+
+    if (reducedMotion.matches) {
+
+        pauseHero();
+
+    } else {
+
+        playHero();
+
+    }
 
 }
 
