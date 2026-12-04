@@ -2548,15 +2548,38 @@ h3 {
 }
 
 
+
 /* ========================================
    SITE FOOTER
 ======================================== */
 
 .site-footer {
-    padding: 55px 0 0;
+    padding: 40px 0 0;
+
     color: var(--white);
     background: var(--navy-dark);
 }
+
+
+/* ========================================
+   FOOTER MAIN LAYOUT
+======================================== */
+
+.site-footer__main {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(260px, 1.1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 40px;
+
+    padding-bottom: 35px;
+}
+
 
 /* ========================================
    FOOTER QUICK LINKS
@@ -2564,14 +2587,16 @@ h3 {
 
 .site-footer__nav {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 40px;
 
-    padding-bottom: 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-self: start;
+
+    gap: 25px;
 }
 
 .site-footer__column h2 {
-    margin-bottom: 22px;
+    margin-bottom: 18px;
 
     color: var(--white);
 
@@ -2582,7 +2607,8 @@ h3 {
 .site-footer__column ul {
     display: flex;
     flex-direction: column;
-    gap: 13px;
+
+    gap: 11px;
 
     margin: 0;
     padding: 0;
@@ -2603,64 +2629,6 @@ h3 {
     color: var(--gold);
 }
 
-/* ========================================
-   CAMPUS AND BRANDING ROW
-======================================== */
-
-.site-footer__top {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: center;
-    gap: 40px;
-
-    padding: 25px 0 40px;
-
-    border-top: none;
-}
-
-/* Campus Information */
-
-.site-footer__campus h2 {
-    margin-bottom: 15px;
-
-    color: var(--gold);
-
-    font-size: 1rem;
-    font-weight: 800;
-}
-
-.site-footer__campus address {
-    margin-bottom: 12px;
-
-    color: #c6d2e0;
-
-    font-size: 0.95rem;
-    font-style: normal;
-    line-height: 1.8;
-}
-
-.site-footer__campus > a {
-    color: var(--white);
-
-    font-size: 0.95rem;
-    font-weight: 700;
-
-    transition: color 0.3s ease;
-}
-
-.site-footer__campus > a:hover {
-    color: var(--gold);
-}
-
-/* Campus Alignment */
-
-.site-footer__campus--main {
-    text-align: left;
-}
-
-.site-footer__campus--south {
-    text-align: right;
-}
 
 /* ========================================
    CENTER BRANDING
@@ -2669,18 +2637,22 @@ h3 {
 .site-footer__brand {
     display: flex;
     flex-direction: column;
+
     align-items: center;
+    justify-content: center;
 
     text-align: center;
 }
 
 .site-footer__logo {
     display: inline-flex;
+
     align-items: center;
     justify-content: center;
+
     gap: 12px;
 
-    margin-bottom: 18px;
+    margin-bottom: 16px;
 
     color: var(--white);
 }
@@ -2691,6 +2663,7 @@ h3 {
 
     width: 56px;
     height: 56px;
+
     flex-shrink: 0;
 
     border: 2px solid var(--gold);
@@ -2718,7 +2691,7 @@ h3 {
 }
 
 .site-footer__tagline {
-    margin-bottom: 22px;
+    margin-bottom: 20px;
 
     color: #c6d2e0;
 
@@ -2726,25 +2699,30 @@ h3 {
     line-height: 1.6;
 }
 
+
 /* ========================================
    SOCIAL MEDIA ICONS
 ======================================== */
 
 .site-footer__social-links {
     display: flex;
+
     align-items: center;
     justify-content: center;
+
     flex-wrap: wrap;
-    gap: 12px;
+
+    gap: 10px;
 }
 
 .site-footer__social-links a {
     display: flex;
+
     align-items: center;
     justify-content: center;
 
-    width: 42px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
 
     color: var(--white);
 
@@ -2768,31 +2746,41 @@ h3 {
     transform: translateY(-3px);
 }
 
+
 /* ========================================
    BOTTOM FOOTER
 ======================================== */
 
 .site-footer__bottom {
     display: flex;
+
     align-items: center;
     justify-content: space-between;
+
     gap: 25px;
 
-    padding: 28px 0;
+    padding: 22px 0;
 
     border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.site-footer__bottom p {
+    margin: 0;
 }
 
 .site-footer__bottom p,
 .site-footer__legal a {
     color: #aebed0;
+
     font-size: 0.82rem;
 }
 
 .site-footer__legal {
     display: flex;
+
     align-items: center;
     flex-wrap: wrap;
+
     gap: 25px;
 }
 
@@ -2800,82 +2788,170 @@ h3 {
     color: var(--gold);
 }
 
-/* Accessibility */
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
 
 .site-footer a:focus-visible {
     outline: 3px solid var(--gold);
     outline-offset: 4px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+
+    .site-footer a {
+        transition: none;
+    }
+
+    .site-footer__social-links a:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ========================================
+   SMALL DESKTOP
+======================================== */
+
+@media (max-width: 1400px) {
+
+    .site-footer__main {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(240px, 1fr)
+            minmax(0, 1fr);
+
+        gap: 25px;
+    }
+
+    .site-footer__nav {
+        gap: 20px;
+    }
+
+}
+
+
 /* ========================================
    TABLET RESPONSIVE
 ======================================== */
 
-@media (max-width: 900px) {
+@media (max-width: 1200px) {
 
-    .site-footer__nav {
+    .site-footer__main {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 40px;
-    }
 
-    .site-footer__top {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 35px;
     }
 
     .site-footer__brand {
         grid-column: 1 / -1;
         grid-row: 1;
+
+        padding-bottom: 10px;
     }
 
-    .site-footer__campus--south {
-        text-align: left;
+    .site-footer__nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 25px;
+    }
+
+    .site-footer__bottom {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 15px;
+
+        text-align: center;
+    }
+
+    .site-footer__legal {
+        justify-content: center;
     }
 
 }
+
 
 /* ========================================
    MOBILE RESPONSIVE
 ======================================== */
 
-@media (max-width: 600px) {
+@media (max-width: 750px) {
 
     .site-footer {
-        padding-top: 55px;
+        padding-top: 35px;
     }
 
-    .site-footer__nav {
+    .site-footer__main {
         grid-template-columns: 1fr;
-        gap: 35px;
 
-        padding-bottom: 45px;
-    }
+        gap: 30px;
 
-    .site-footer__top {
-        grid-template-columns: 1fr;
-        gap: 35px;
-
-        padding: 40px 0;
+        padding-bottom: 30px;
     }
 
     .site-footer__brand {
         grid-column: auto;
-        grid-row: auto;
+        grid-row: 1;
+
+        padding-bottom: 5px;
     }
 
-    .site-footer__campus--main,
-    .site-footer__campus--south {
-        text-align: center;
+    .site-footer__nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 25px;
+    }
+
+    .site-footer__column h2 {
+        margin-bottom: 15px;
+    }
+
+    .site-footer__column ul {
+        gap: 10px;
     }
 
     .site-footer__bottom {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
+        padding: 22px 0;
+
+        gap: 15px;
     }
 
     .site-footer__legal {
         gap: 15px;
+    }
+
+}
+
+
+/* ========================================
+   SMALL PHONES
+======================================== */
+
+@media (max-width: 400px) {
+
+    .site-footer__nav {
+        gap: 15px;
+    }
+
+    .site-footer__column h2 {
+        font-size: 0.9rem;
+    }
+
+    .site-footer__column a {
+        font-size: 0.85rem;
+    }
+
+    .site-footer__social-links {
+        gap: 8px;
+    }
+
+    .site-footer__legal {
+        column-gap: 15px;
+        row-gap: 10px;
     }
 
 }

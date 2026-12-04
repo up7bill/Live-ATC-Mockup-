@@ -1410,92 +1410,66 @@
 
 
 
+
 <!-- ========================================
      SITE FOOTER
 ======================================== -->
 
 <footer class="site-footer">
+
     <div class="container">
 
         <!-- ========================================
-             FOOTER QUICK LINKS
+             FOOTER MAIN
         ======================================== -->
 
-        <nav class="site-footer__nav" aria-label="Footer navigation">
+        <div class="site-footer__main">
 
-            <!-- Admissions -->
-            <div class="site-footer__column">
-                <h2>Admissions</h2>
-                <ul>
-                    <li><a href="#">Apply Now</a></li>
-                    <li><a href="#">Admissions &amp; Aid</a></li>
-                    <li><a href="#">Financial Aid</a></li>
-                    <li><a href="#">Tuition &amp; Fees</a></li>
-                    <li><a href="#">Request Information</a></li>
-                </ul>
-            </div>
+            <!-- LEFT QUICK LINKS -->
 
-            <!-- Academics -->
-            <div class="site-footer__column">
-                <h2>Academics</h2>
-                <ul>
-                    <li><a href="#">Academic Programs</a></li>
-                    <li><a href="#">Tuition-Free Programs</a></li>
-                    <li><a href="#">Workforce Training</a></li>
-                    <li><a href="#">College Catalog</a></li>
-                    <li><a href="#">Academic Calendar</a></li>
-                </ul>
-            </div>
+            <nav class="site-footer__nav site-footer__nav--left"
+                 aria-label="Admissions and academic links">
 
-            <!-- Student Resources -->
-            <div class="site-footer__column">
-                <h2>Student Resources</h2>
-                <ul>
-                    <li><a href="#">My ATC</a></li>
-                    <li><a href="#">Student Services</a></li>
-                    <li><a href="#">Career Services</a></li>
-                    <li><a href="#">Library</a></li>
-                    <li><a href="#">Directory</a></li>
-                </ul>
-            </div>
+                <!-- Admissions -->
 
-            <!-- About ATC -->
-            <div class="site-footer__column">
-                <h2>About ATC</h2>
-                <ul>
-                    <li><a href="#">About the College</a></li>
-                    <li><a href="#">News &amp; Events</a></li>
-                    <li><a href="#">ATC Foundation</a></li>
-                    <li><a href="#">Contact Us</a></li>
-                    <li><a href="#">Campus Locations</a></li>
-                </ul>
-            </div>
+                <div class="site-footer__column">
 
-        </nav>
+                    <h2>Admissions</h2>
 
-        <!-- ========================================
-             CAMPUSES AND BRANDING
-        ======================================== -->
+                    <ul>
+                        <li><a href="#">Apply Now</a></li>
+                        <li><a href="#">Admissions &amp; Aid</a></li>
+                        <li><a href="#">Financial Aid</a></li>
+                        <li><a href="#">Tuition &amp; Fees</a></li>
+                        <li><a href="#">Request Information</a></li>
+                    </ul>
 
-        <div class="site-footer__top">
+                </div>
 
-            <!-- Main Campus -->
-            <div class="site-footer__campus site-footer__campus--main">
 
-                <h2>Main Campus</h2>
+                <!-- Academics -->
 
-                <address>
-                    1560 Metropolitan Parkway SW<br>
-                    Atlanta, GA 30310
-                </address>
+                <div class="site-footer__column">
 
-                <a href="tel:+14042254400">
-                    (404) 225-4400
-                </a>
+                    <h2>Academics</h2>
 
-            </div>
+                    <ul>
+                        <li><a href="#">Academic Programs</a></li>
+                        <li><a href="#">Tuition-Free Programs</a></li>
+                        <li><a href="#">Workforce Training</a></li>
+                        <li><a href="#">College Catalog</a></li>
+                        <li><a href="#">Academic Calendar</a></li>
+                    </ul>
 
-            <!-- College Branding -->
+                </div>
+
+            </nav>
+
+
+            <!-- ========================================
+                 CENTER BRANDING
+            ======================================== -->
+
             <div class="site-footer__brand">
 
                 <a href="index.html"
@@ -1513,11 +1487,16 @@
 
                 </a>
 
+
+                <!-- College Tagline -->
+
                 <p class="site-footer__tagline">
                     Education. Opportunity. Community.
                 </p>
 
+
                 <!-- Social Media -->
+
                 <div class="site-footer__social-links">
 
                     <a href="#" aria-label="ATC Facebook">
@@ -1544,23 +1523,49 @@
 
             </div>
 
-            <!-- South Campus -->
-            <div class="site-footer__campus site-footer__campus--south">
 
-                <h2>South Campus</h2>
+            <!-- RIGHT QUICK LINKS -->
 
-                <address>
-                    485 Atlanta South Parkway<br>
-                    Atlanta, GA 30349
-                </address>
+            <nav class="site-footer__nav site-footer__nav--right"
+                 aria-label="Student resources and college information">
 
-                <a href="tel:+14042254300">
-                    (404) 225-4300
-                </a>
+                <!-- Student Resources -->
 
-            </div>
+                <div class="site-footer__column">
+
+                    <h2>Student Resources</h2>
+
+                    <ul>
+                        <li><a href="#">My ATC</a></li>
+                        <li><a href="#">Student Services</a></li>
+                        <li><a href="#">Career Services</a></li>
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Directory</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- About ATC -->
+
+                <div class="site-footer__column">
+
+                    <h2>About ATC</h2>
+
+                    <ul>
+                        <li><a href="#">About the College</a></li>
+                        <li><a href="#">News &amp; Events</a></li>
+                        <li><a href="#">ATC Foundation</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Campus Locations</a></li>
+                    </ul>
+
+                </div>
+
+            </nav>
 
         </div>
+
 
         <!-- ========================================
              FOOTER BOTTOM
@@ -1574,15 +1579,19 @@
             </p>
 
             <div class="site-footer__legal">
+
                 <a href="#">Accessibility</a>
                 <a href="#">Privacy Policy</a>
                 <a href="#">Non-Discrimination</a>
+
             </div>
 
         </div>
 
     </div>
+
 </footer>
+
 
 
 
