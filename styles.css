@@ -3563,3 +3563,141 @@ h3 {
     justify-content: center;
   }
 }
+
+/* ========================================
+   INTERIOR PAGE HERO
+======================================== */
+
+.interior-hero {
+    position: relative;
+    background: var(--navy);
+    color: var(--white);
+    padding: 30px 0 65px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.interior-hero__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.interior-hero__content {
+    max-width: 850px;
+}
+
+.interior-hero__content h1 {
+    margin: 0 0 18px;
+    color: var(--white);
+    font-size: clamp(2.5rem, 4.5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.interior-hero__content p {
+    margin: 0;
+    color: var(--white);
+    font-size: 1.15rem;
+    line-height: 1.7;
+    max-width: 700px;
+}
+
+
+/* ========================================
+   BREADCRUMBS
+======================================== */
+
+.breadcrumbs ol {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.breadcrumbs li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: #d4dfeb;
+}
+
+.breadcrumbs li + li::before {
+    content: "/";
+    color: #d4dfeb;
+}
+
+.breadcrumbs a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.breadcrumbs a:hover {
+    color: var(--gold);
+    text-decoration: underline;
+}
+
+.breadcrumbs a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+.breadcrumbs li[aria-current="page"] {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+
+/* ========================================
+   INTERIOR HERO RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .interior-hero {
+        min-height: 270px;
+        padding: 25px 0 50px;
+    }
+
+    .interior-hero__inner {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .interior-hero {
+        min-height: 230px;
+        padding: 25px 0 40px;
+    }
+
+    .interior-hero__inner {
+        gap: 25px;
+    }
+
+    .interior-hero__content h1 {
+        font-size: 2.5rem;
+        margin-bottom: 12px;
+    }
+
+    .interior-hero__content p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .breadcrumbs a {
+        transition: none;
+    }
+
+}
