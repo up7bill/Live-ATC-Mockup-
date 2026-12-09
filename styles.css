@@ -3818,7 +3818,7 @@ h3 {
 
 .pathway-card:hover {
     border-color: var(--navy);
-    box-shadow: 0 8px 25px rgba(232, 206, 4, 0.1);
+    box-shadow: 0 8px 25px rgba(0, 40, 85, 0.10);
 }
 
 .pathway-card:hover .pathway-card__image img {
