@@ -3883,3 +3883,208 @@ h3 {
     }
 
 }
+
+/* ========================================
+   ACADEMIC RESOURCES
+======================================== */
+
+.academic-resources {
+    padding: 65px 0 75px;
+    background: #f3f5f7;
+}
+
+.academic-resources__heading {
+    max-width: 800px;
+    margin-bottom: 35px;
+}
+
+.academic-resources__heading h2 {
+    margin: 0 0 15px;
+    color: var(--navy);
+    font-size: clamp(1.8rem, 3vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.academic-resources__heading p {
+    margin: 0;
+    color: var(--gray-700);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   ACADEMIC RESOURCES GRID
+======================================== */
+
+.academic-resources__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+
+/* ========================================
+   RESOURCE CARDS
+======================================== */
+
+.academic-resource-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    height: 100%;
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid #dce2e9;
+    color: var(--navy);
+    text-decoration: none;
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.academic-resource-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    background: #edf2f7;
+    color: var(--navy);
+    font-size: 1.8rem;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.academic-resource-card__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-self: stretch;
+}
+
+.academic-resource-card__content h3 {
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-size: 1.3rem;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.academic-resource-card__content p {
+    margin: 0 0 20px;
+    color: var(--gray-700);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.academic-resource-card__link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    color: var(--blue);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.academic-resource-card__link i {
+    transition: transform 0.3s ease;
+}
+
+
+/* ========================================
+   RESOURCE CARD INTERACTIONS
+======================================== */
+
+.academic-resource-card:hover {
+    border-color: var(--navy);
+    box-shadow: 0 8px 25px rgba(0, 40, 85, 0.08);
+}
+
+.academic-resource-card:hover
+.academic-resource-card__icon {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.academic-resource-card:hover
+.academic-resource-card__link i {
+    transform: translateX(5px);
+}
+
+.academic-resource-card:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .academic-resources__grid {
+        gap: 25px;
+    }
+
+    .academic-resource-card {
+        padding: 25px;
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .academic-resources__grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .academic-resources {
+        padding: 50px 0;
+    }
+
+    .academic-resources__heading {
+        margin-bottom: 25px;
+    }
+
+    .academic-resource-card {
+        padding: 25px;
+        gap: 15px;
+    }
+
+    .academic-resource-card__icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.4rem;
+    }
+
+    .academic-resource-card__content h3 {
+        font-size: 1.15rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .academic-resource-card,
+    .academic-resource-card__icon,
+    .academic-resource-card__link i {
+        transition: none;
+    }
+
+    .academic-resource-card:hover
+    .academic-resource-card__link i {
+        transform: none;
+    }
+
+}
