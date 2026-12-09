@@ -2021,6 +2021,7 @@ h3 {
 
 .enrollment-cta {
     padding: 40px 0;
+    margin-bottom: 40px;
     background: var(--off-white);
 }
 
