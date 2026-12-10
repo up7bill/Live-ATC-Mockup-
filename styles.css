@@ -4248,3 +4248,300 @@ h3 {
     }
 
 }
+
+/* ========================================
+   ACADEMIC PROGRAM DIRECTORY
+======================================== */
+
+.program-directory {
+    padding: 70px 0 80px;
+    background: var(--white);
+}
+
+.program-directory__heading {
+    margin-bottom: 30px;
+}
+
+.program-directory__heading h2 {
+    margin: 0 0 15px;
+    color: var(--navy);
+    font-size: clamp(1.8rem, 3vw, 2.75rem);
+    font-weight: 800;
+}
+
+.program-directory__heading p {
+    color: var(--gray-700);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   PROGRAM SEARCH
+======================================== */
+
+.program-directory__search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 20px;
+    margin-bottom: 35px;
+    border: 1px solid #cbd5e1;
+    background: var(--white);
+}
+
+.program-directory__search i {
+    color: var(--navy);
+    font-size: 1.25rem;
+}
+
+.program-directory__search input {
+    width: 100%;
+    min-width: 0;
+    padding: 18px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--navy);
+    font: inherit;
+}
+
+.program-directory__search:focus-within {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+}
+
+
+/* ========================================
+   DIRECTORY LAYOUT
+======================================== */
+
+.program-directory__layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    align-items: start;
+    gap: 35px;
+}
+
+
+/* ========================================
+   FILTER SIDEBAR
+======================================== */
+
+.program-filters {
+    padding: 25px;
+    background: var(--off-white);
+    border: 1px solid #dce2e9;
+}
+
+.program-filters__heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dce2e9;
+}
+
+.program-filters__heading h3 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+#clear-filters {
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--blue);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#clear-filters:hover {
+    text-decoration: underline;
+}
+
+.program-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 22px 0;
+    border-bottom: 1px solid #dce2e9;
+}
+
+.program-filter:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.program-filter label {
+    color: var(--navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.program-filter select {
+    width: 100%;
+    padding: 12px 10px;
+    border: 1px solid #cbd5e1;
+    background: var(--white);
+    color: var(--navy);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.program-filter__checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.program-filter__checkbox input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--navy);
+}
+
+
+/* ========================================
+   RESULTS TOOLBAR
+======================================== */
+
+.program-results__toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+#program-count {
+    margin: 0;
+    color: var(--gray-700);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.program-results__controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#program-sort {
+    height: 42px;
+    padding: 0 15px;
+    border: 1px solid #cbd5e1;
+    background: var(--white);
+    color: var(--navy);
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.program-view-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #cbd5e1;
+    background: var(--white);
+    color: var(--navy);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.program-view-button:hover,
+.program-view-button.is-active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+
+/* ========================================
+   PROGRAM RESULTS GRID
+======================================== */
+
+.program-results__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.program-results__grid.is-list {
+    grid-template-columns: 1fr;
+}
+
+.program-results__empty {
+    padding: 60px 25px;
+    background: var(--off-white);
+    text-align: center;
+}
+
+.program-results__empty h3 {
+    margin-bottom: 12px;
+    color: var(--navy);
+}
+
+.program-results__empty p {
+    color: var(--gray-700);
+}
+
+.program-directory button:focus-visible,
+.program-directory select:focus-visible,
+.program-directory input[type="checkbox"]:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .program-directory__layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .program-filters {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .program-directory__layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .program-directory {
+        padding: 50px 0;
+    }
+
+    .program-results__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .program-directory__search {
+        margin-bottom: 25px;
+    }
+
+}

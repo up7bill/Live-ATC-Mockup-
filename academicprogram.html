@@ -597,7 +597,245 @@
 </main>
 
     
+<!-- ========================================
+     ACADEMIC PROGRAM DIRECTORY
+========================================= -->
 
+<section class="program-directory">
+
+    <div class="container">
+
+        <div class="program-directory__heading">
+
+            <h2>Find Your Program</h2>
+
+            <p>
+                Explore our academic offerings and discover
+                a pathway that aligns with your career goals.
+            </p>
+
+        </div>
+
+
+        <!-- PROGRAM SEARCH -->
+
+        <div class="program-directory__search">
+
+            <i class="bi bi-search" aria-hidden="true"></i>
+
+            <input
+                type="search"
+                id="program-search"
+                placeholder="Search by program name or keyword..."
+                aria-label="Search academic programs"
+            >
+
+        </div>
+
+
+        <!-- DIRECTORY LAYOUT -->
+
+        <div class="program-directory__layout">
+
+
+            <!-- FILTER SIDEBAR -->
+
+            <aside class="program-filters"
+                   aria-label="Program filters">
+
+                <div class="program-filters__heading">
+
+                    <h3>Filter Programs</h3>
+
+                    <button type="button"
+                            id="clear-filters">
+                        Clear All
+                    </button>
+
+                </div>
+
+
+                <!-- Area of Study -->
+
+                <div class="program-filter">
+
+                    <label for="area-filter">
+                        Area of Study
+                    </label>
+
+                    <select id="area-filter">
+
+                        <option value="all">All Areas</option>
+
+                        <option value="Business">
+                            Business
+                        </option>
+
+                        <option value="Health Sciences">
+                            Health Sciences
+                        </option>
+
+                        <option value="Information Technology">
+                            Information Technology
+                        </option>
+
+                        <option value="Technical &amp; Industrial">
+                            Technical &amp; Industrial
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Credential Type -->
+
+                <div class="program-filter">
+
+                    <label for="credential-filter">
+                        Credential Type
+                    </label>
+
+                    <select id="credential-filter">
+
+                        <option value="all">
+                            All Credentials
+                        </option>
+
+                        <option value="Degree">Degree</option>
+
+                        <option value="Diploma">Diploma</option>
+
+                        <option value="Certificate">
+                            Certificate
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Tuition-Free Filter -->
+
+                <div class="program-filter">
+
+                    <label class="program-filter__checkbox">
+
+                        <input
+                            type="checkbox"
+                            id="tuition-filter"
+                        >
+
+                        Tuition-Free Programs
+
+                    </label>
+
+                </div>
+
+            </aside>
+
+
+            <!-- PROGRAM RESULTS -->
+
+            <div class="program-results">
+
+
+                <!-- Results Toolbar -->
+
+                <div class="program-results__toolbar">
+
+                    <p id="program-count"
+                       role="status"
+                       aria-live="polite">
+                        0 programs found
+                    </p>
+
+                    <div class="program-results__controls">
+
+                        <select
+                            id="program-sort"
+                            aria-label="Sort programs"
+                        >
+
+                            <option value="az">
+                                A–Z
+                            </option>
+
+                            <option value="za">
+                                Z–A
+                            </option>
+
+                        </select>
+
+
+                        <!-- Grid View -->
+
+                        <button
+                            type="button"
+                            id="grid-view"
+                            class="program-view-button is-active"
+                            aria-label="Grid view"
+                            aria-pressed="true"
+                        >
+                            <i class="bi bi-grid"
+                               aria-hidden="true"></i>
+                        </button>
+
+
+                        <!-- List View -->
+
+                        <button
+                            type="button"
+                            id="list-view"
+                            class="program-view-button"
+                            aria-label="List view"
+                            aria-pressed="false"
+                        >
+                            <i class="bi bi-list-ul"
+                               aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DYNAMIC PROGRAM CARDS -->
+
+                <div class="program-results__grid"
+                     id="program-grid">
+
+                    <!-- JavaScript generates cards here -->
+
+                </div>
+
+
+                <!-- EMPTY RESULTS MESSAGE -->
+
+                <div class="program-results__empty"
+                     id="no-programs"
+                     hidden>
+
+                    <h3>No matching programs found.</h3>
+
+                    <p>
+                        Try adjusting your search or filters.
+                    </p>
+
+                </div>
+
+                <noscript>
+                    Please enable JavaScript to use
+                    the academic program directory.
+                </noscript>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
 
 
