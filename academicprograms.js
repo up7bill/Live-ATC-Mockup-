@@ -9,7 +9,7 @@ const academicPrograms = [
         area: "Technical & Industrial",
         credentials: ["Diploma", "Certificate"],
         tuitionFree: true,
-        image: "Assets/images/automotive.jpg",
+        image: "Assets/images/atc-social-preview.png",
         keywords: ["cars", "mechanic", "repair", "vehicles"],
         url: "programdetail.html"
     },
@@ -19,7 +19,7 @@ const academicPrograms = [
         area: "Business",
         credentials: ["Degree", "Diploma"],
         tuitionFree: false,
-        image: "Assets/images/business.jpg",
+        image: "Assets/images/atc-social-preview.png",
         keywords: ["leadership", "management", "entrepreneurship"],
         url: ""
     },
@@ -29,7 +29,7 @@ const academicPrograms = [
         area: "Information Technology",
         credentials: ["Degree", "Certificate"],
         tuitionFree: false,
-        image: "Assets/images/cybersecurity.jpg",
+        image: "Assets/images/atc-social-preview.png",
         keywords: ["computers", "security", "networking", "technology"],
         url: ""
     },
@@ -39,7 +39,7 @@ const academicPrograms = [
         area: "Technical & Industrial",
         credentials: ["Degree", "Diploma"],
         tuitionFree: false,
-        image: "Assets/images/culinary.jpg",
+        image: "Assets/images/atc-social-preview.png",
         keywords: ["cooking", "chef", "food", "hospitality"],
         url: ""
     },
@@ -49,7 +49,7 @@ const academicPrograms = [
         area: "Health Sciences",
         credentials: ["Degree"],
         tuitionFree: false,
-        image: "Assets/images/nursing.jpg",
+        image: "Assets/images/atc-social-preview.png",
         keywords: ["healthcare", "medical", "patient care"],
         url: ""
     },
@@ -59,13 +59,12 @@ const academicPrograms = [
         area: "Technical & Industrial",
         credentials: ["Diploma", "Certificate"],
         tuitionFree: true,
-        image: "Assets/images/welding.jpg",
+        image: "Assets/images/atc-social-preview.png",
         keywords: ["metal", "fabrication", "manufacturing"],
         url: ""
     }
 ];
 
-console.log(academicPrograms);
 
 /* ========================================
    DOM ELEMENTS
