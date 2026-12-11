@@ -4728,22 +4728,44 @@ a.academic-card__link:hover {
 
 @media (max-width: 600px) {
 
+    .program-results__grid.is-list {
+        gap: 12px;
+    }
+
     .is-list .academic-card {
         grid-template-columns: 1fr;
     }
 
     .is-list .academic-card__image {
-        aspect-ratio: 16 / 9;
-        height: auto;
-        min-height: 0;
+        display: none;
     }
 
     .is-list .academic-card__content {
-        padding: 20px;
+        padding: 18px 20px;
+    }
+
+    .is-list .academic-card__category {
+        margin-bottom: 6px;
+        font-size: 0.7rem;
     }
 
     .is-list .academic-card__content h3 {
-        font-size: 1.25rem;
+        margin-bottom: 8px;
+        font-size: 1.15rem;
+    }
+
+    .is-list .academic-card__credentials {
+        margin-bottom: 12px;
+        font-size: 0.85rem;
+    }
+
+    .is-list .academic-card__tuition {
+        margin-bottom: 12px;
+    }
+
+    .is-list .academic-card__link {
+        padding-top: 12px;
+        font-size: 0.85rem;
     }
 
 }
