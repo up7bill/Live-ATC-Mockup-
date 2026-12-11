@@ -62,7 +62,17 @@ const academicPrograms = [
         image: "Assets/images/atc-social-preview.png",
         keywords: ["metal", "fabrication", "manufacturing"],
         url: ""
-    }
+    },
+    {
+    id: 7,
+    name: "Accounting",
+    area: "Business",
+    credentials: ["Degree", "Diploma", "Certificate"],
+    tuitionFree: false,
+    image: "Assets/images/accounting.jpg",
+    keywords: ["finance", "bookkeeping", "taxes", "business"],
+    url: ""
+}
 ];
 
 
@@ -147,7 +157,131 @@ function renderPrograms(programs) {
 
 
 /* ========================================
+   DIRECTORY CONTROLS
+======================================== */
+
+const programSearch = document.getElementById("program-search");
+const areaFilter = document.getElementById("area-filter");
+const credentialFilter = document.getElementById("credential-filter");
+const tuitionFilter = document.getElementById("tuition-filter");
+const programSort = document.getElementById("program-sort");
+const clearFilters = document.getElementById("clear-filters");
+
+
+/* ========================================
+   FILTER AND SORT PROGRAMS
+======================================== */
+
+function filterPrograms() {
+
+    const searchTerm = programSearch.value.toLowerCase().trim();
+    const selectedArea = areaFilter.value;
+    const selectedCredential = credentialFilter.value;
+    const tuitionOnly = tuitionFilter.checked;
+    const sortOrder = programSort.value;
+
+
+    const filteredPrograms = academicPrograms.filter(program => {
+
+        // Search by name, area, credentials or keywords
+
+        const searchableText = [
+            program.name,
+            program.area,
+            ...program.credentials,
+            ...program.keywords
+        ].join(" ").toLowerCase();
+
+        const matchesSearch =
+            searchableText.includes(searchTerm);
+
+
+        // Filter by area of study
+
+        const matchesArea =
+            selectedArea === "all" ||
+            program.area === selectedArea;
+
+
+        // Filter by credential type
+
+        const matchesCredential =
+            selectedCredential === "all" ||
+            program.credentials.includes(selectedCredential);
+
+
+        // Filter by tuition-free eligibility
+
+        const matchesTuition =
+            !tuitionOnly || program.tuitionFree;
+
+
+        // Return programs that meet every condition
+
+        return (
+            matchesSearch &&
+            matchesArea &&
+            matchesCredential &&
+            matchesTuition
+        );
+
+    });
+
+
+    // Sort matching programs alphabetically
+
+    filteredPrograms.sort((a, b) => {
+
+        if (sortOrder === "za") {
+            return b.name.localeCompare(a.name);
+        }
+
+        return a.name.localeCompare(b.name);
+
+    });
+
+
+    // Render the updated results
+
+    renderPrograms(filteredPrograms);
+
+}
+
+
+/* ========================================
+   EVENT LISTENERS
+======================================== */
+
+programSearch.addEventListener("input", filterPrograms);
+
+areaFilter.addEventListener("change", filterPrograms);
+
+credentialFilter.addEventListener("change", filterPrograms);
+
+tuitionFilter.addEventListener("change", filterPrograms);
+
+programSort.addEventListener("change", filterPrograms);
+
+
+/* ========================================
+   CLEAR ALL FILTERS
+======================================== */
+
+clearFilters.addEventListener("click", () => {
+
+    programSearch.value = "";
+    areaFilter.value = "all";
+    credentialFilter.value = "all";
+    tuitionFilter.checked = false;
+    programSort.value = "az";
+
+    filterPrograms();
+
+});
+
+
+/* ========================================
    INITIAL RENDER
 ======================================== */
 
-renderPrograms(academicPrograms);
+filterPrograms();
