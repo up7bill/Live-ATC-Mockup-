@@ -4688,3 +4688,62 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   ACADEMIC PROGRAM LIST VIEW
+======================================== */
+
+.program-results__grid.is-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.is-list .academic-card {
+    display: grid;
+    grid-template-columns: 30% minmax(0, 1fr);
+}
+
+.is-list .academic-card__image {
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 220px;
+}
+
+.is-list .academic-card__content {
+    padding: 25px 30px;
+}
+
+.is-list .academic-card__content h3 {
+    font-size: 1.5rem;
+}
+
+.is-list .academic-card__link {
+    margin-top: auto;
+}
+
+
+/* ========================================
+   LIST VIEW RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .is-list .academic-card {
+        grid-template-columns: 1fr;
+    }
+
+    .is-list .academic-card__image {
+        aspect-ratio: 16 / 9;
+        height: auto;
+        min-height: 0;
+    }
+
+    .is-list .academic-card__content {
+        padding: 20px;
+    }
+
+    .is-list .academic-card__content h3 {
+        font-size: 1.25rem;
+    }
+
+}

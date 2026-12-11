@@ -69,7 +69,7 @@ const academicPrograms = [
     area: "Business",
     credentials: ["Degree", "Diploma", "Certificate"],
     tuitionFree: false,
-    image: "Assets/images/accounting.jpg",
+    image: "Assets/images/atc-social-preview.png",
     keywords: ["finance", "bookkeeping", "taxes", "business"],
     url: ""
 }
@@ -279,6 +279,50 @@ clearFilters.addEventListener("click", () => {
 
 });
 
+/* ========================================
+   GRID AND LIST VIEW CONTROLS
+======================================== */
+
+const gridView = document.getElementById("grid-view");
+const listView = document.getElementById("list-view");
+
+
+function setProgramView(view) {
+
+    const isList = view === "list";
+
+    // Change the directory layout
+
+    programGrid.classList.toggle("is-list", isList);
+
+
+    // Update the active buttons
+
+    gridView.classList.toggle("is-active", !isList);
+    listView.classList.toggle("is-active", isList);
+
+
+    // Update accessibility attributes
+
+    gridView.setAttribute("aria-pressed", String(!isList));
+    listView.setAttribute("aria-pressed", String(isList));
+
+}
+
+
+/* VIEW EVENT LISTENERS */
+
+gridView.addEventListener("click", () => {
+
+    setProgramView("grid");
+
+});
+
+listView.addEventListener("click", () => {
+
+    setProgramView("list");
+
+});
 
 /* ========================================
    INITIAL RENDER
