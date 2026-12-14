@@ -4840,3 +4840,184 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   INDIVIDUAL ACADEMIC PROGRAM PAGE
+======================================== */
+
+/* PROGRAM HERO */
+
+.program-hero {
+    background: var(--navy);
+    color: var(--white);
+    padding: 30px 0 60px;
+}
+
+.program-hero .breadcrumbs {
+    margin-bottom: 40px;
+}
+
+.program-hero__layout {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.program-hero__content {
+    min-width: 0;
+}
+
+.program-hero__category {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 15px;
+}
+
+.program-hero__content h1 {
+    color: var(--white);
+    font-size: clamp(2.5rem, 4.5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+    margin: 0 0 20px;
+}
+
+.program-hero__content p {
+    color: var(--white);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 0 30px;
+}
+
+/* PROGRAM HERO BUTTONS */
+
+.program-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.program-hero__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 25px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.program-hero__button--primary {
+    background: var(--gold);
+    color: var(--navy);
+    border-color: var(--gold);
+}
+
+.program-hero__button--primary:hover {
+    background: var(--white);
+    border-color: var(--white);
+    color: var(--navy);
+}
+
+.program-hero__button--secondary {
+    background: transparent;
+    color: var(--white);
+    border-color: var(--white);
+}
+
+.program-hero__button--secondary:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+.program-hero__button:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 4px;
+}
+
+/* PROGRAM HERO IMAGE */
+
+.program-hero__image {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--navy-dark);
+}
+
+.program-hero__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PROGRAM HERO RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .program-hero__layout {
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .program-hero {
+        padding: 25px 0 40px;
+    }
+
+    .program-hero__layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .program-hero .breadcrumbs {
+        margin-bottom: 30px;
+    }
+
+    .program-hero__image {
+        aspect-ratio: 16 / 9;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .program-hero__content h1 {
+        font-size: 2.5rem;
+    }
+
+    .program-hero__content p {
+        font-size: 1rem;
+    }
+
+    .program-hero__actions {
+        flex-direction: column;
+    }
+
+    .program-hero__button {
+        width: 100%;
+    }
+
+    .program-hero .breadcrumbs ol {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .program-hero__button {
+        transition: none;
+    }
+
+}
