@@ -5021,3 +5021,73 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   PROGRAM IN-PAGE NAVIGATION
+======================================== */
+
+.program-nav {
+    background: var(--off-white);
+    border-bottom: 1px solid #dce2e9;
+}
+
+.program-nav__links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.program-nav__links li {
+    flex-shrink: 0;
+}
+
+.program-nav__links a {
+    display: block;
+    padding: 22px 0;
+    color: var(--navy);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.program-nav__links a:hover,
+.program-nav__links a.is-active {
+    border-bottom-color: var(--gold);
+}
+
+.program-nav__links a:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: -4px;
+}
+
+/* PROGRAM NAVIGATION RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .program-nav__links {
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 25px;
+    }
+
+    .program-nav__links a {
+        padding: 18px 0;
+        font-size: 0.85rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .program-nav__links a {
+        transition: none;
+    }
+
+}
