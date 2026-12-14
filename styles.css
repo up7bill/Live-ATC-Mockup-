@@ -5529,10 +5529,69 @@ a.academic-card__link:hover {
    PROGRAM ENROLLMENT CTA
 ======================================== */
 
+.program-enrollment {
+    background: var(--white);
+    padding: 0 0 55px;
+}
+
+.program-enrollment__banner {
+    background: var(--gold);
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.program-enrollment__banner h2 {
+    color: var(--navy);
+    font-size: clamp(1.8rem, 3vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.program-enrollment__banner p {
+    color: var(--navy);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0 0 30px;
+}
+
+/* ENROLLMENT BUTTONS */
+
+.program-enrollment__actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.program-enrollment__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 25px;
+    border: 2px solid var(--navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.program-enrollment__button--primary {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.program-enrollment__button--primary:hover {
+    background: var(--navy-dark);
+    border-color: var(--navy-dark);
+    color: var(--white);
+}
+
 .program-enrollment__button--secondary {
     background: transparent;
     color: var(--navy);
-    border-color: var(--navy);
 }
 
 .program-enrollment__button--secondary:hover {
@@ -5540,7 +5599,35 @@ a.academic-card__link:hover {
     color: var(--white);
 }
 
-.program-enrollment__button--secondary:focus-visible {
+.program-enrollment__button:focus-visible {
     outline: 2px solid var(--navy);
     outline-offset: 4px;
+}
+
+/* ENROLLMENT CTA RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .program-enrollment__banner {
+        padding: 35px 20px;
+    }
+
+    .program-enrollment__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .program-enrollment__button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .program-enrollment__button {
+        transition: none;
+    }
+
 }
