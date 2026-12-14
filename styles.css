@@ -5257,3 +5257,133 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   REUSABLE PROGRAM ACCORDION
+======================================== */
+
+.program-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.program-accordion__item {
+    border: 1px solid #dce2e9;
+    background: var(--white);
+}
+
+/* ACCORDION HEADER */
+
+.program-accordion__item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 25px;
+    background: var(--off-white);
+    color: var(--navy);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    transition: background 0.3s ease;
+}
+
+.program-accordion__item summary::-webkit-details-marker {
+    display: none;
+}
+
+.program-accordion__item summary::marker {
+    content: "";
+}
+
+.program-accordion__item summary:hover {
+    background: #e8ecf0;
+}
+
+.program-accordion__item summary:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: -4px;
+}
+
+.program-accordion__item summary i {
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+/* OPEN ACCORDION STATE */
+
+.program-accordion__item[open] summary {
+    background: var(--off-white);
+    box-shadow: inset 4px 0 0 var(--gold);
+    border-bottom: 1px solid #dce2e9;
+}
+
+.program-accordion__item[open] summary i {
+    transform: rotate(45deg);
+}
+
+/* ACCORDION CONTENT */
+
+.program-accordion__content {
+    padding: 25px;
+}
+
+.program-accordion__content h3 {
+    color: var(--navy);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.program-accordion__content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0 0 20px;
+}
+
+.program-accordion__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--blue);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.program-accordion__link:hover {
+    text-decoration: underline;
+    color: var(--navy);
+}
+
+.program-accordion__link:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+}
+
+/* ACCORDION RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .program-accordion__item summary {
+        padding: 18px 20px;
+        font-size: 0.95rem;
+    }
+
+    .program-accordion__content {
+        padding: 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .program-accordion__item summary,
+    .program-accordion__item summary i {
+        transition: none;
+    }
+
+}
