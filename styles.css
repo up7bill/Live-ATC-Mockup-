@@ -5387,3 +5387,49 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   PROGRAM CAREER OPPORTUNITIES
+======================================== */
+
+.program-careers {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 0;
+}
+
+.program-careers li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--off-white);
+    padding: 20px;
+    color: var(--gray-700);
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.program-careers li i {
+    color: var(--gold);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+/* CAREER OPPORTUNITIES RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .program-careers {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .program-careers li {
+        padding: 16px;
+    }
+
+}
