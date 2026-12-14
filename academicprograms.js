@@ -69,7 +69,7 @@ const academicPrograms = [
     area: "Business",
     credentials: ["Degree", "Diploma", "Certificate"],
     tuitionFree: false,
-    image: "Assets/images/marketing.jpg",
+    image: "Assets/images/atc-social-preview.png",
     keywords: ["advertising", "sales", "social media", "branding", "sports management"],
     url: ""
     },
@@ -79,7 +79,7 @@ const academicPrograms = [
     area: "Information Technology",
     credentials: ["Degree", "Diploma", "Certificate"],
     tuitionFree: false,
-    image: "Assets/images/programming.jpg",
+    image: "Assets/images/atc-social-preview.png",
     keywords: ["coding", "software", "development", "java", "computers"],
     url: ""
 },
@@ -89,7 +89,7 @@ const academicPrograms = [
     area: "Personal & Public Services",
     credentials: ["Certificate"],
     tuitionFree: false,
-    image: "Assets/images/cosmetology.jpg",
+    image: "Assets/images/atc-social-preview.png",
     keywords: ["beauty", "hair", "salon", "nails", "skincare"],
     url: ""
 },
@@ -99,7 +99,7 @@ const academicPrograms = [
     area: "Health Sciences",
     credentials: ["Degree"],
     tuitionFree: false,
-    image: "Assets/images/dental.jpg",
+    image: "Assets/images/atc-social-preview.png",
     keywords: ["dentistry", "teeth", "oral health", "healthcare"],
     url: ""
 },
@@ -109,7 +109,7 @@ const academicPrograms = [
     area: "Media & Entertainment",
     credentials: ["Degree", "Diploma", "Certificate"],
     tuitionFree: false,
-    image: "Assets/images/media.jpg",
+    image: "Assets/images/atc-social-preview.png",
     keywords: ["graphic design", "film", "video", "animation", "production"],
     url: ""
 },
@@ -119,7 +119,7 @@ const academicPrograms = [
     area: "Health Sciences",
     credentials: ["Degree", "Certificate"],
     tuitionFree: false,
-    image: "Assets/images/radiology.jpg",
+    image: "Assets/images/atc-social-preview.png",
     keywords: ["x-ray", "medical imaging", "radiology", "healthcare"],
     url: ""
 }
