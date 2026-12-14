@@ -11,13 +11,13 @@ const academicPrograms = [
         tuitionFree: true,
         image: "Assets/images/atc-social-preview.png",
         keywords: ["cars", "mechanic", "repair", "vehicles"],
-        url: "programdetail.html"
+        url: "indy-acad-pro.html"
     },
     {
         id: 2,
         name: "Business Management",
         area: "Business",
-        credentials: ["Degree", "Diploma"],
+        credentials: ["Degree", "Diploma", "Certificate"],
         tuitionFree: false,
         image: "Assets/images/atc-social-preview.png",
         keywords: ["leadership", "management", "entrepreneurship"],
@@ -27,7 +27,7 @@ const academicPrograms = [
         id: 3,
         name: "Cybersecurity",
         area: "Information Technology",
-        credentials: ["Degree", "Certificate"],
+        credentials: ["Degree", "Certificate", "Diploma"],
         tuitionFree: false,
         image: "Assets/images/atc-social-preview.png",
         keywords: ["computers", "security", "networking", "technology"],
@@ -36,8 +36,8 @@ const academicPrograms = [
     {
         id: 4,
         name: "Culinary Arts",
-        area: "Technical & Industrial",
-        credentials: ["Degree", "Diploma"],
+        area: "Personal & Public Services",
+        credentials: ["Degree", "Diploma", "Certificate"],
         tuitionFree: false,
         image: "Assets/images/atc-social-preview.png",
         keywords: ["cooking", "chef", "food", "hospitality"],
@@ -47,7 +47,7 @@ const academicPrograms = [
         id: 5,
         name: "Nursing",
         area: "Health Sciences",
-        credentials: ["Degree"],
+        credentials: ["Degree", "Certificate"],
         tuitionFree: false,
         image: "Assets/images/atc-social-preview.png",
         keywords: ["healthcare", "medical", "patient care"],
@@ -55,7 +55,7 @@ const academicPrograms = [
     },
     {
         id: 6,
-        name: "Welding Technology",
+        name: "Welding and Joining Technology",
         area: "Technical & Industrial",
         credentials: ["Diploma", "Certificate"],
         tuitionFree: true,
@@ -65,12 +65,62 @@ const academicPrograms = [
     },
     {
     id: 7,
-    name: "Accounting",
+    name: "Marketing Management",
     area: "Business",
     credentials: ["Degree", "Diploma", "Certificate"],
     tuitionFree: false,
-    image: "Assets/images/atc-social-preview.png",
-    keywords: ["finance", "bookkeeping", "taxes", "business"],
+    image: "Assets/images/marketing.jpg",
+    keywords: ["advertising", "sales", "social media", "branding", "sports management"],
+    url: ""
+    },
+    {
+    id: 8,
+    name: "Computer Programming",
+    area: "Information Technology",
+    credentials: ["Degree", "Diploma", "Certificate"],
+    tuitionFree: false,
+    image: "Assets/images/programming.jpg",
+    keywords: ["coding", "software", "development", "java", "computers"],
+    url: ""
+},
+{
+    id: 9,
+    name: "Cosmetology",
+    area: "Personal & Public Services",
+    credentials: ["Certificate"],
+    tuitionFree: false,
+    image: "Assets/images/cosmetology.jpg",
+    keywords: ["beauty", "hair", "salon", "nails", "skincare"],
+    url: ""
+},
+{
+    id: 10,
+    name: "Dental Hygiene",
+    area: "Health Sciences",
+    credentials: ["Degree"],
+    tuitionFree: false,
+    image: "Assets/images/dental.jpg",
+    keywords: ["dentistry", "teeth", "oral health", "healthcare"],
+    url: ""
+},
+{
+    id: 11,
+    name: "Design and Media Production Technology",
+    area: "Media & Entertainment",
+    credentials: ["Degree", "Diploma", "Certificate"],
+    tuitionFree: false,
+    image: "Assets/images/media.jpg",
+    keywords: ["graphic design", "film", "video", "animation", "production"],
+    url: ""
+},
+{
+    id: 12,
+    name: "Radiologic Technology",
+    area: "Health Sciences",
+    credentials: ["Degree", "Certificate"],
+    tuitionFree: false,
+    image: "Assets/images/radiology.jpg",
+    keywords: ["x-ray", "medical imaging", "radiology", "healthcare"],
     url: ""
 }
 ];
