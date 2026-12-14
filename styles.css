@@ -5091,3 +5091,169 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   PROGRAM CONTENT & SIDEBAR
+======================================== */
+
+.program-detail {
+    background: var(--white);
+    padding: 65px 0 80px;
+}
+
+.program-detail__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 60px;
+}
+
+.program-detail__main {
+    min-width: 0;
+}
+
+.program-detail__sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 0;
+}
+
+/* MAIN CONTENT SECTIONS */
+
+.program-detail__section {
+    padding-bottom: 35px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #dce2e9;
+    scroll-margin-top: 180px;
+}
+
+.program-detail__section:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.program-detail__section h2 {
+    color: var(--navy);
+    font-size: clamp(1.6rem, 2.5vw, 2.25rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 25px;
+}
+
+.program-detail__section p {
+    color: var(--gray-700);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0 0 20px;
+}
+
+.program-detail__section p:last-child {
+    margin-bottom: 0;
+}
+
+/* ========================================
+   PROGRAM AT A GLANCE
+======================================== */
+
+.program-glance {
+    background: var(--off-white);
+    border: 1px solid #dce2e9;
+    border-top: 4px solid var(--gold);
+    padding: 30px;
+}
+
+.program-glance h2 {
+    color: var(--navy);
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.program-glance__list {
+    margin: 0;
+    padding: 0;
+}
+
+.program-glance__item {
+    padding: 18px 0;
+    border-bottom: 1px solid #dce2e9;
+}
+
+.program-glance__item dt {
+    color: var(--gray-700);
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.program-glance__item dd {
+    color: var(--navy);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.program-glance__tuition {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gold);
+    color: var(--navy-dark);
+    padding: 14px;
+    margin-top: 25px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.program-glance__tuition i {
+    font-size: 1.1rem;
+}
+
+/* ========================================
+   PROGRAM DETAIL RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .program-detail__layout {
+        gap: 35px;
+    }
+
+    .program-glance {
+        padding: 22px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .program-detail {
+        padding: 50px 0 60px;
+    }
+
+    .program-detail__layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .program-detail__section {
+        padding-bottom: 25px;
+        margin-bottom: 25px;
+    }
+
+    .program-detail__section h2 {
+        margin-bottom: 18px;
+    }
+
+    .program-glance {
+        padding: 20px;
+    }
+
+}
