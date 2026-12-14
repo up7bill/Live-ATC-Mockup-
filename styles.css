@@ -5524,3 +5524,23 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   PROGRAM ENROLLMENT CTA
+======================================== */
+
+.program-enrollment__button--secondary {
+    background: transparent;
+    color: var(--navy);
+    border-color: var(--navy);
+}
+
+.program-enrollment__button--secondary:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.program-enrollment__button--secondary:focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 4px;
+}
