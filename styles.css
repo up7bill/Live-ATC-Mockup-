@@ -6652,3 +6652,160 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   ADMISSIONS CTA
+======================================== */
+
+.admissions-cta {
+    background: var(--white);
+    padding: 0 0 55px;
+}
+
+/* NAVY CTA BANNER */
+
+.admissions-cta__banner {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 65px 40px;
+}
+
+/* EYEBROW */
+
+.admissions-cta__eyebrow {
+    display: block;
+    color: var(--gold);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* HEADING & DESCRIPTION */
+
+.admissions-cta__banner h2 {
+    color: var(--white);
+    font-size: clamp(2rem, 3.5vw, 3.25rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    margin: 0 0 20px;
+}
+
+.admissions-cta__banner p {
+    color: var(--white);
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+/* CTA BUTTONS */
+
+.admissions-cta__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.admissions-cta__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 16px 25px;
+    border: 2px solid transparent;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* PRIMARY GOLD BUTTON */
+
+.admissions-cta__button--primary {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy-dark);
+}
+
+.admissions-cta__button--primary:hover {
+    background: var(--white);
+    border-color: var(--white);
+    color: var(--navy);
+}
+
+/* SECONDARY OUTLINED BUTTON */
+
+.admissions-cta__button--secondary {
+    background: transparent;
+    border-color: var(--white);
+    color: var(--white);
+}
+
+.admissions-cta__button--secondary:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+/* ARROW ANIMATION */
+
+.admissions-cta__button i {
+    transition: transform 0.3s ease;
+}
+
+.admissions-cta__button:hover i,
+.admissions-cta__button:focus-visible i {
+    transform: translateX(4px);
+}
+
+.admissions-cta__button:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 4px;
+}
+
+/* ========================================
+   ADMISSIONS CTA RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .admissions-cta {
+        padding-bottom: 35px;
+    }
+
+    .admissions-cta__banner {
+        padding: 40px 20px;
+    }
+
+    .admissions-cta__banner p {
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+    }
+
+    .admissions-cta__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .admissions-cta__button {
+        width: 100%;
+        padding: 15px 12px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .admissions-cta__button,
+    .admissions-cta__button i {
+        transition: none;
+    }
+
+}
