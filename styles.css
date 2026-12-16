@@ -6051,3 +6051,229 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   STEPS TO ENROLLMENT
+======================================== */
+
+.enrollment-steps {
+    background: var(--off-white);
+    padding: 80px 0 90px;
+}
+
+/* SECTION HEADING */
+
+.enrollment-steps__heading {
+    max-width: 800px;
+    margin-bottom: 50px;
+}
+
+.enrollment-steps__heading h2 {
+    color: var(--navy);
+    font-size: clamp(1.8rem, 3vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.enrollment-steps__heading p {
+    color: var(--navy);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ENROLLMENT STEPS GRID */
+
+.enrollment-steps__grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* CONNECTING LINE */
+
+.enrollment-steps__grid::before {
+    content: "";
+    position: absolute;
+    top: 49px;
+    left: calc((100% - 90px) / 8);
+    right: calc((100% - 90px) / 8);
+    height: 2px;
+    background: #cbd5e1;
+}
+
+/* INDIVIDUAL STEP */
+
+.enrollment-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 0;
+}
+
+/* NUMBERED ALL STARS */
+
+.enrollment-step__number {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    background: var(--gold);
+    color: var(--navy-dark);
+    clip-path: polygon(
+        50% 0%,
+        65% 32%,
+        100% 38%,
+        75% 63%,
+        80% 100%,
+        50% 82%,
+        20% 100%,
+        25% 63%,
+        0% 38%,
+        35% 32%
+    );
+    font-size: 2rem;
+    font-weight: 800;
+    padding-top: 10px;
+    box-sizing: border-box;
+    margin-bottom: 25px;
+}
+
+/* STEP CONTENT */
+
+.enrollment-step h3 {
+    color: var(--navy);
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.enrollment-step p {
+    color: var(--navy);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    max-width: 260px;
+    margin: 0;
+}
+
+/* ENROLLMENT BUTTON */
+
+.enrollment-steps__actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+.enrollment-steps__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 16px 25px;
+    background: var(--navy);
+    border: 2px solid var(--navy);
+    color: var(--white);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.enrollment-steps__button:hover {
+    background: var(--gold);
+    color: var(--navy-dark);
+    border-color: var(--gold);
+}
+
+.enrollment-steps__button:focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 4px;
+}
+
+/* ========================================
+   ENROLLMENT STEPS RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .enrollment-steps__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 30px;
+    }
+
+    .enrollment-steps__grid::before {
+        display: none;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .enrollment-steps {
+        padding: 50px 0 60px;
+    }
+
+    .enrollment-steps__heading {
+        margin-bottom: 35px;
+    }
+
+    .enrollment-steps__grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .enrollment-step {
+        display: grid;
+        grid-template-columns: 60px minmax(0, 1fr);
+        column-gap: 20px;
+        align-items: start;
+        text-align: left;
+    }
+
+    .enrollment-step__number {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+        margin: 0;
+    }
+
+    .enrollment-step h3 {
+        grid-column: 2;
+        margin-bottom: 8px;
+    }
+
+    .enrollment-step p {
+        grid-column: 2;
+        max-width: none;
+    }
+
+    .enrollment-steps__actions {
+        margin-top: 35px;
+    }
+
+    .enrollment-steps__button {
+        width: 100%;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .enrollment-steps__button {
+        transition: none;
+    }
+
+}
