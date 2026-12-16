@@ -6277,3 +6277,217 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   TUITION & FINANCIAL AID
+======================================== */
+
+.affordability {
+    background: var(--white);
+    padding: 100px 0;
+}
+
+/* OVERLAPPING SECTION LAYOUT */
+
+.affordability__layout {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: center;
+}
+
+/* STUDENT IMAGE */
+
+.affordability__image {
+    grid-column: 1 / 7;
+    grid-row: 1;
+    height: 620px;
+    background: var(--off-white);
+    overflow: hidden;
+}
+
+.affordability__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* GOLD CONTENT PANEL */
+
+.affordability__content {
+    position: relative;
+    grid-column: 6 / 13;
+    grid-row: 1;
+    z-index: 1;
+    background: var(--gold);
+    color: var(--navy-dark);
+    padding: 50px 60px;
+}
+
+/* EYEBROW */
+
+.affordability__eyebrow {
+    display: block;
+    color: var(--navy-dark);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.affordability__eyebrow::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background: var(--navy-dark);
+    margin: 20px 0;
+}
+
+/* HEADING & DESCRIPTION */
+
+.affordability__content h2 {
+    color: var(--navy-dark);
+    font-size: clamp(2.2rem, 4vw, 3.75rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+    margin: 0 0 25px;
+}
+
+.affordability__content p {
+    color: var(--navy-dark);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0 0 25px;
+}
+
+/* FINANCIAL AID RESOURCE LINKS */
+
+.affordability__links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.affordability__links li {
+    border-bottom: 1px solid rgba(0, 27, 59, 0.25);
+}
+
+.affordability__links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 12px;
+    color: var(--navy-dark);
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.affordability__links a i {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease,
+                color 0.3s ease;
+}
+
+/* NAVY HOVER EFFECT */
+
+.affordability__links a:hover,
+.affordability__links a:focus-visible {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.affordability__links a:hover i,
+.affordability__links a:focus-visible i {
+    color: var(--gold);
+    transform: translateX(4px);
+}
+
+.affordability__links a:focus-visible {
+    outline: 2px solid var(--navy-dark);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   AFFORDABILITY RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .affordability__content {
+        padding: 40px;
+    }
+
+    .affordability__image {
+        height: 580px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .affordability {
+        padding: 60px 0;
+    }
+
+    .affordability__layout {
+        grid-template-columns: 1fr;
+    }
+
+    .affordability__image {
+        grid-column: 1;
+        grid-row: 1;
+        height: 400px;
+    }
+
+    .affordability__content {
+        grid-column: 1;
+        grid-row: 2;
+        width: 92%;
+        margin: -40px auto 0;
+        padding: 35px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .affordability {
+        padding: 50px 0;
+    }
+
+    .affordability__image {
+        height: 280px;
+    }
+
+    .affordability__content {
+        width: 94%;
+        margin-top: -25px;
+        padding: 30px 20px;
+    }
+
+    .affordability__content h2 {
+        font-size: 2.2rem;
+    }
+
+    .affordability__links a {
+        font-size: 0.9rem;
+        padding: 16px 10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .affordability__links a,
+    .affordability__links a i {
+        transition: none;
+    }
+
+}
