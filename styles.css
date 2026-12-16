@@ -5631,3 +5631,243 @@ a.academic-card__link:hover {
     }
 
 }
+
+/* ========================================
+   ABSTRACT INTERIOR HERO
+======================================== */
+
+.abstract-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 550px;
+    background: linear-gradient(
+        135deg,
+        var(--white) 0%,
+        #f1f3f6 100%
+    );
+    padding: 30px 0 70px;
+}
+
+/* DECORATIVE ARTWORK */
+
+.abstract-hero__artwork {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 58%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.abstract-hero__artwork svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* HERO CONTENT */
+
+.abstract-hero__inner {
+    position: relative;
+}
+
+.abstract-hero__content {
+    max-width: 600px;
+    width: 48%;
+    padding: 65px 0 25px;
+}
+
+/* LIGHT BACKGROUND BREADCRUMBS */
+
+.abstract-hero .breadcrumbs a {
+    color: var(--gray-700);
+}
+
+.abstract-hero .breadcrumbs a:hover {
+    color: var(--blue);
+}
+
+.abstract-hero .breadcrumbs li {
+    color: var(--gray-700);
+}
+
+.abstract-hero .breadcrumbs li::before {
+    color: var(--gray-700);
+}
+
+.abstract-hero .breadcrumbs [aria-current="page"] {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+/* HERO LABEL & GOLD ACCENT */
+
+.abstract-hero__label {
+    display: block;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.abstract-hero__label::before {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 5px;
+    background: var(--gold);
+    margin-bottom: 20px;
+}
+
+/* HERO TYPOGRAPHY */
+
+.abstract-hero__content h1 {
+    color: var(--navy);
+    font-size: clamp(3rem, 5vw, 5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.045em;
+    margin: 0 0 25px;
+}
+
+.abstract-hero__content p {
+    color: var(--gray-700);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 500px;
+    margin: 0 0 30px;
+}
+
+/* HERO BUTTONS */
+
+.abstract-hero__actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.abstract-hero__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 25px;
+    border: 2px solid var(--navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.abstract-hero__button--primary {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.abstract-hero__button--primary:hover {
+    background: var(--navy-dark);
+    border-color: var(--navy-dark);
+    color: var(--white);
+}
+
+.abstract-hero__button--secondary {
+    background: transparent;
+    color: var(--navy);
+}
+
+.abstract-hero__button--secondary:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.abstract-hero__button:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+}
+
+/* ========================================
+   ABSTRACT HERO RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .abstract-hero {
+        min-height: 500px;
+    }
+
+    .abstract-hero__content {
+        width: 55%;
+        padding-top: 50px;
+    }
+
+    .abstract-hero__artwork {
+        width: 50%;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .abstract-hero {
+        min-height: auto;
+        padding: 25px 0 200px;
+    }
+
+    .abstract-hero__content {
+        width: 100%;
+        max-width: 600px;
+        padding: 40px 0 20px;
+    }
+
+    .abstract-hero__artwork {
+        top: auto;
+        width: 75%;
+        height: 190px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .abstract-hero {
+        padding-bottom: 150px;
+    }
+
+    .abstract-hero__content h1 {
+        font-size: 2.75rem;
+    }
+
+    .abstract-hero__content p {
+        font-size: 1rem;
+    }
+
+    .abstract-hero__artwork {
+        width: 100%;
+        height: 140px;
+    }
+
+    .abstract-hero__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .abstract-hero__button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .abstract-hero__button {
+        transition: none;
+    }
+
+}

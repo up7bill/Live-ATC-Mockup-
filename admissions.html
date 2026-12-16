@@ -547,6 +547,174 @@
 
     <!-- ABSTRACT HERO -->
 
+    <section class="abstract-hero">
+
+    <!-- DECORATIVE WAVE ARTWORK -->
+    <div class="abstract-hero__artwork" aria-hidden="true">
+
+        <svg
+            viewBox="0 0 800 600"
+            preserveAspectRatio="none"
+            xmlns="http://www.w3.org/2000/svg"
+            focusable="false"
+        >
+
+            <defs>
+
+                <!-- GOLD GRADIENT -->
+                <linearGradient id="abstractGold"
+                    x1="0%" y1="0%" x2="100%" y2="100%">
+
+                    <stop offset="0%" stop-color="#ffdc89"/>
+                    <stop offset="100%" stop-color="#e6a126"/>
+
+                </linearGradient>
+
+                <!-- BLUE GRADIENT -->
+                <linearGradient id="abstractBlue"
+                    x1="0%" y1="0%" x2="100%" y2="100%">
+
+                    <stop offset="0%" stop-color="#245589"/>
+                    <stop offset="100%" stop-color="#002855"/>
+
+                </linearGradient>
+
+                <!-- LAYER SHADOW -->
+                <filter id="abstractShadow"
+                    x="-30%" y="-30%"
+                    width="160%" height="160%">
+
+                    <feDropShadow
+                        dx="-7"
+                        dy="-5"
+                        stdDeviation="10"
+                        flood-color="#001b3b"
+                        flood-opacity="0.18"
+                    />
+
+                </filter>
+
+            </defs>
+
+            <!-- LIGHT GOLD LAYER -->
+            <path
+                d="M800 0
+                   L800 600
+                   L0 600
+                   C60 445 270 500 350 345
+                   C430 190 650 260 700 100
+                   C725 30 770 10 800 0 Z"
+                fill="#fbe8b9"
+            />
+
+            <!-- GOLD GRADIENT LAYER -->
+            <path
+                d="M800 90
+                   L800 600
+                   L100 600
+                   C160 480 350 530 420 380
+                   C490 230 690 300 800 90 Z"
+                fill="url(#abstractGold)"
+                filter="url(#abstractShadow)"
+            />
+
+            <!-- DEEP GOLD LAYER -->
+            <path
+                d="M800 230
+                   L800 600
+                   L220 600
+                   C290 490 460 555 520 420
+                   C580 300 720 375 800 230 Z"
+                fill="#d99a23"
+                filter="url(#abstractShadow)"
+            />
+
+            <!-- BLUE LAYER -->
+            <path
+                d="M800 320
+                   L800 600
+                   L350 600
+                   C430 500 560 565 625 460
+                   C680 370 750 425 800 320 Z"
+                fill="url(#abstractBlue)"
+                filter="url(#abstractShadow)"
+            />
+
+            <!-- DARK NAVY LAYER -->
+            <path
+                d="M800 440
+                   L800 600
+                   L510 600
+                   C580 535 680 570 735 500
+                   Q775 455 800 440 Z"
+                fill="#001b3b"
+                filter="url(#abstractShadow)"
+            />
+
+        </svg>
+
+    </div>
+
+    <!-- HERO CONTENT -->
+    <div class="container abstract-hero__inner">
+
+        <!-- BREADCRUMBS -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+
+            <ol>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li aria-current="page">
+                    Admissions &amp; Aid
+                </li>
+            </ol>
+
+        </nav>
+
+        <div class="abstract-hero__content">
+
+            <span class="abstract-hero__label">
+                Admissions &amp; Aid
+            </span>
+
+            <h1>
+                Your Journey<br>
+                Starts Here.
+            </h1>
+
+            <p>
+                From applying to paying for college,
+                we're here to help you take the next
+                step toward your future.
+            </p>
+
+            <div class="abstract-hero__actions">
+
+                <a href="#"
+                   class="abstract-hero__button abstract-hero__button--primary">
+
+                    Apply Now
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+
+                </a>
+
+                <a href="#"
+                   class="abstract-hero__button abstract-hero__button--secondary">
+
+                    Request Information
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
     <!-- STUDENT ADMISSION PATHWAYS -->
 
     <!-- STEPS TO ENROLLMENT -->
