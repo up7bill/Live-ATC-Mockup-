@@ -5976,22 +5976,13 @@ a.academic-card__link:hover {
 .admission-card:focus-visible {
     background: var(--gold);
     border-color: var(--gold);
-    color: var(--white);
-}
-
-.admission-card:hover h3,
-.admission-card:hover p,
-.admission-card:hover .admission-card__icon,
-.admission-card:focus-visible h3,
-.admission-card:focus-visible p,
-.admission-card:focus-visible .admission-card__icon {
-    color: var(--white);
+    color: var(--navy);
 }
 
 .admission-card:hover .admission-card__link,
 .admission-card:focus-visible .admission-card__link {
-    color: var(--white);
-    border-color: rgba(255, 255, 255, 0.5);
+    color: var(--navy);
+    border-color: rgba(0, 40, 85, 0.25);
 }
 
 .admission-card:hover .admission-card__link i,
