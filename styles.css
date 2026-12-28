@@ -5677,8 +5677,13 @@ a.academic-card__link:hover {
     max-width: 600px;
     width: 48%;
     padding: 65px 0 25px;
+}
 
-    
+/* Abstract Hero - Wide Content Variation */
+
+.abstract-hero__content--wide {
+    width: 60%;
+    max-width: 850px;
 }
 
 /* LIGHT BACKGROUND BREADCRUMBS */
