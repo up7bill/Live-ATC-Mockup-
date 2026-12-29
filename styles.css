@@ -8399,9 +8399,6 @@ a.academic-card__link:hover {
 /* SECTION HEADING */
 
 .latest-news__heading {
-    display: flex;
-    align-items: center;
-    gap: 30px;
     margin-bottom: 35px;
 }
 
@@ -8410,13 +8407,6 @@ a.academic-card__link:hover {
     font-weight: 800;
     line-height: 1.2;
     color: var(--navy);
-}
-
-.latest-news__heading::after {
-    content: "";
-    flex: 1;
-    height: 2px;
-    background: var(--gold);
 }
 
 /* CATEGORY FILTERS */
