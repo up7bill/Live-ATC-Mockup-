@@ -7005,3 +7005,203 @@ a.academic-card__link:hover {
     }
 
 }
+
+
+/* ========================================
+   TRAINING OPPORTUNITIES
+======================================== */
+
+.training-opportunities {
+    padding: 80px 0 90px;
+    background: var(--off-white);
+    scroll-margin-top: 180px;
+}
+
+.training-opportunities__heading {
+    margin-bottom: 40px;
+}
+
+.training-opportunities__heading h2 {
+    font-size: clamp(1.8rem, 3vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.training-opportunities__heading p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--navy);
+}
+
+/* TRAINING GRID */
+
+.training-opportunities__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* TRAINING CARDS */
+
+.training-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    min-width: 0;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid #dce2e9;
+    color: var(--navy);
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        color 0.3s ease;
+}
+
+/* ICON */
+
+.training-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    background: var(--gold);
+    color: var(--navy-dark);
+    font-size: 2rem;
+}
+
+/* CARD CONTENT */
+
+.training-card__content {
+    flex: 1;
+    min-width: 0;
+}
+
+.training-card__content h3 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.3;
+    color: inherit;
+    margin-bottom: 10px;
+}
+
+.training-card__content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: inherit;
+    margin: 0;
+}
+
+.training-card__arrow {
+    flex-shrink: 0;
+    font-size: 1.3rem;
+    transition: transform 0.3s ease;
+}
+
+/* HOVER AND FOCUS */
+
+.training-card:hover,
+.training-card:focus-visible {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+.training-card:hover .training-card__arrow,
+.training-card:focus-visible .training-card__arrow {
+    color: var(--gold);
+    transform: translateX(4px);
+}
+
+.training-card:focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+    .training-card {
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .training-card__icon {
+        width: 65px;
+        height: 65px;
+        font-size: 1.75rem;
+    }
+
+    .training-card__content h3 {
+        font-size: 1.1rem;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .training-opportunities__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .training-opportunities {
+        padding: 55px 0 60px;
+    }
+
+    .training-opportunities__heading {
+        margin-bottom: 30px;
+    }
+
+    .training-card {
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .training-card__icon {
+        width: 55px;
+        height: 55px;
+        font-size: 1.5rem;
+    }
+
+    .training-card__content h3 {
+        font-size: 1rem;
+    }
+
+    .training-card__content p {
+        font-size: 0.85rem;
+    }
+
+    .training-card__arrow {
+        font-size: 1rem;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .training-card,
+    .training-card__arrow {
+        transition: none;
+    }
+
+    .training-card:hover .training-card__arrow,
+    .training-card:focus-visible .training-card__arrow {
+        transform: none;
+    }
+
+}
