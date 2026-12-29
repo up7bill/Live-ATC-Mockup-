@@ -16,7 +16,7 @@ const featuredTraining = [
         id: "technology",
         title: "Information Technology",
         description: "Develop in-demand digital and technical skills for today's workforce.",
-        image: "Assets/images/atc 13.jpeg",
+        image: "Assets/images/atc 13.jpg",
         alt: "Students participating in information technology training",
         url: "#"
     },
@@ -24,7 +24,7 @@ const featuredTraining = [
         id: "healthcare",
         title: "Healthcare Training",
         description: "Expand your knowledge and build skills for a career in healthcare.",
-        image: "Assets/images/atc 14.jpeg",
+        image: "Assets/images/atc 14.jpg",
         alt: "Students participating in healthcare training",
         url: "#"
     }
