@@ -7534,3 +7534,228 @@ a.academic-card__link:hover {
     }
 
 }
+
+
+/* ========================================
+   WORKFORCE TRAINING RESOURCES
+======================================== */
+
+.workforce-resources {
+    padding: 20px 0 100px;
+    background: var(--white);
+}
+
+/* SECTION HEADING */
+
+.workforce-resources__heading {
+    max-width: 900px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.workforce-resources__heading::before {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 5px;
+    margin: 0 auto 25px;
+    background: var(--gold);
+}
+
+.workforce-resources__heading h2 {
+    font-size: clamp(1.8rem, 3vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.workforce-resources__heading p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--navy);
+}
+
+/* CONTINUOUS RESOURCE PANEL */
+
+.workforce-resources__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--off-white);
+    border-top: 5px solid var(--gold);
+}
+
+/* INDIVIDUAL RESOURCE */
+
+.workforce-resource {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    padding: 40px 25px;
+    border-right: 1px solid #dce2e9;
+    color: var(--navy);
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.workforce-resource:last-child {
+    border-right: none;
+}
+
+/* RESOURCE ICON */
+
+.workforce-resource__icon {
+    display: block;
+    font-size: 2.75rem;
+    line-height: 1;
+    margin-bottom: 25px;
+    transition: color 0.3s ease;
+}
+
+/* RESOURCE CONTENT */
+
+.workforce-resource h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.4;
+    color: inherit;
+    margin-bottom: 12px;
+}
+
+.workforce-resource p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: inherit;
+    margin-bottom: 25px;
+}
+
+.workforce-resource__arrow {
+    font-size: 1.4rem;
+    margin-top: auto;
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* HOVER AND FOCUS */
+
+.workforce-resource:hover,
+.workforce-resource:focus-visible {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.workforce-resource:hover .workforce-resource__icon,
+.workforce-resource:focus-visible .workforce-resource__icon,
+.workforce-resource:hover .workforce-resource__arrow,
+.workforce-resource:focus-visible .workforce-resource__arrow {
+    color: var(--gold);
+}
+
+.workforce-resource:hover .workforce-resource__arrow,
+.workforce-resource:focus-visible .workforce-resource__arrow {
+    transform: translateX(5px);
+}
+
+.workforce-resource:focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 4px;
+    z-index: 1;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+    .workforce-resource {
+        padding: 35px 20px;
+    }
+
+    .workforce-resource h3 {
+        font-size: 1.05rem;
+    }
+
+    .workforce-resource__icon {
+        font-size: 2.4rem;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .workforce-resources {
+        padding: 20px 0 75px;
+    }
+
+    .workforce-resources__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .workforce-resource:nth-child(2) {
+        border-right: none;
+    }
+
+    .workforce-resource:nth-child(-n+2) {
+        border-bottom: 1px solid #dce2e9;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .workforce-resources {
+        padding: 15px 0 60px;
+    }
+
+    .workforce-resources__heading {
+        margin-bottom: 30px;
+    }
+
+    .workforce-resource {
+        padding: 30px 15px;
+    }
+
+    .workforce-resource__icon {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .workforce-resource h3 {
+        font-size: 0.95rem;
+        overflow-wrap: anywhere;
+    }
+
+    .workforce-resource p {
+        font-size: 0.85rem;
+        margin-bottom: 20px;
+    }
+
+    .workforce-resource__arrow {
+        font-size: 1.15rem;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .workforce-resource,
+    .workforce-resource__icon,
+    .workforce-resource__arrow {
+        transition: none;
+    }
+
+    .workforce-resource:hover .workforce-resource__arrow,
+    .workforce-resource:focus-visible .workforce-resource__arrow {
+        transform: none;
+    }
+
+}
