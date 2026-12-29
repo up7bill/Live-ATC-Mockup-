@@ -7759,3 +7759,251 @@ a.academic-card__link:hover {
     }
 
 }
+
+
+/* ========================================
+   WORKFORCE TRAINING CTA
+======================================== */
+
+.workforce-cta {
+    padding: 0 0 55px;
+    background: var(--white);
+}
+
+/* CTA BANNER */
+
+.workforce-cta__banner {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 65px 60px;
+    background: var(--gold);
+    color: var(--navy-dark);
+}
+
+/* DECORATIVE ARTWORK */
+
+.workforce-cta__artwork {
+    position: absolute;
+    right: -100px;
+    bottom: -150px;
+    width: 450px;
+    height: 450px;
+    color: var(--navy-dark);
+    opacity: 0.12;
+    transform: rotate(15deg);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.workforce-cta__artwork svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* CTA CONTENT */
+
+.workforce-cta__content {
+    flex: 1;
+    max-width: 650px;
+}
+
+.workforce-cta__eyebrow {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.workforce-cta__content h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+    color: var(--navy-dark);
+    margin-bottom: 20px;
+}
+
+.workforce-cta__content p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--navy-dark);
+}
+
+/* CTA ACTIONS */
+
+.workforce-cta__actions {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 15px;
+}
+
+/* CTA BUTTONS */
+
+.workforce-cta__button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 16px 25px;
+    border: 2px solid var(--navy-dark);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.workforce-cta__button i {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+/* PRIMARY BUTTON */
+
+.workforce-cta__button--primary {
+    background: var(--navy-dark);
+    color: var(--white);
+}
+
+.workforce-cta__button--primary:hover,
+.workforce-cta__button--primary:focus-visible {
+    background: var(--white);
+    border-color: var(--white);
+    color: var(--navy-dark);
+}
+
+/* SECONDARY BUTTON */
+
+.workforce-cta__button--secondary {
+    background: transparent;
+    color: var(--navy-dark);
+}
+
+.workforce-cta__button--secondary:hover,
+.workforce-cta__button--secondary:focus-visible {
+    background: var(--navy-dark);
+    color: var(--white);
+}
+
+/* BUTTON INTERACTION */
+
+.workforce-cta__button:hover i,
+.workforce-cta__button:focus-visible i {
+    transform: translateX(5px);
+}
+
+.workforce-cta__button:focus-visible {
+    outline: 2px solid var(--navy-dark);
+    outline-offset: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+    .workforce-cta__banner {
+        padding: 50px 40px;
+        gap: 35px;
+    }
+
+    .workforce-cta__button {
+        padding: 15px 20px;
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .workforce-cta__banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .workforce-cta__content {
+        max-width: 100%;
+    }
+
+    .workforce-cta__actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .workforce-cta__artwork {
+        width: 350px;
+        height: 350px;
+        right: -80px;
+        bottom: -110px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .workforce-cta {
+        padding-bottom: 35px;
+    }
+
+    .workforce-cta__banner {
+        padding: 40px 25px;
+        gap: 25px;
+    }
+
+    .workforce-cta__eyebrow {
+        font-size: 0.7rem;
+    }
+
+    .workforce-cta__content p {
+        font-size: 0.95rem;
+    }
+
+    .workforce-cta__actions {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .workforce-cta__button {
+        font-size: 0.9rem;
+        padding: 14px 18px;
+    }
+
+    .workforce-cta__artwork {
+        width: 280px;
+        height: 280px;
+        right: -65px;
+        bottom: -90px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .workforce-cta__button,
+    .workforce-cta__button i {
+        transition: none;
+    }
+
+    .workforce-cta__button:hover i,
+    .workforce-cta__button:focus-visible i {
+        transform: none;
+    }
+
+}
